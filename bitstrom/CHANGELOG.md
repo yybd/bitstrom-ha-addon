@@ -1,10 +1,25 @@
 # Changelog
 
-## Unreleased
+## 1.0.4
 
+This release also brings what Bitstrom 1.0.3 changed; the add-on went from
+1.0.2 straight to 1.0.4.
+
+- Collections are tabs at the top, like a browser's: the open one has a menu
+  to manage them, a hidden one sits dimmed at the end, and **+** makes a new
+  one. An empty collection says so and offers Search.
+- Pick several items to move or remove at once, and delete a collection with
+  what is in it. The list can be shuffled, sorted, and narrowed as you type.
+- Music folders and media servers are searched by their tags (artist, album,
+  composer, genre, year) and much further; a folder plays, or is added, with
+  its subfolders, up to 20,000 tracks.
+- A song's row shows its artist and album; adding starts on the open
+  collection, and the add window copes with many collections.
+- A music folder added later is found in Search; a folder that cannot be
+  read says so.
+- A new install opens straight on the list, with clearer first steps.
 - A **Log level** option: `debug` writes every request, every file served
-  and each command sent to a player to the add-on's Log tab. It takes effect
-  with the first server image that reads it (after 1.0.3).
+  and each command sent to a player to the add-on's Log tab.
 - The log carries the time on every line and says much more by default: a
   summary at start, what the players do, why a file could not be served.
 - **Settings → Copy diagnostics** in the app copies the server's set-up and

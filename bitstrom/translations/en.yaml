@@ -5,3 +5,9 @@ configuration:
       The folder that holds bitstrom-library.json and bitstrom-settings.json.
       Point your other devices at the same folder (a synced folder works well)
       and they share one library and one set of settings.
+  log_level:
+    name: Log level
+    description: >-
+      How much the add-on writes to its Log tab. "info" says what the server
+      does; "debug" adds every request, every file served and each command
+      sent to a player — use it while looking for a problem, then set it back.

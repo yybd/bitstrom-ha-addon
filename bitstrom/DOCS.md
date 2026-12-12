@@ -19,6 +19,7 @@ the add-on's file server on port 17771.
 | Option | Default | |
 | --- | --- | --- |
 | `library_dir` | `/share/bitstrom` | The folder holding `bitstrom-library.json` and `bitstrom-settings.json`. |
+| `log_level` | `info` | How much the **Log** tab says: `debug`, `info`, `warn` or `error`. |
 
 **Sharing with your other devices.** The phone and desktop apps keep the
 library in a folder you choose. Make it the same folder everywhere and every
@@ -48,6 +49,19 @@ The add-on uses the host network: players and media servers are found by
 multicast (SSDP / mDNS), and players must reach the file server. Ports:
 `17770` (app and API — also what the sidebar opens) and `17771` (file
 server).
+
+## When something does not work
+
+The add-on's **Log** tab says, at start, the version, each music folder and
+whether it can be read, and the players and media servers saved; and while
+it runs, which player was connected to, what was asked to play, an error a
+player reports and a file that could not be served, with the reason. Set
+`log_level` to `debug` for every request and each command sent to a player,
+and back to `info` afterwards.
+
+In the app, **Settings → Copy diagnostics** puts the server's set-up and its
+last log lines on the clipboard, with no password, token or key in it —
+ready to paste into an issue.
 
 ## Support
 

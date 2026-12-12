@@ -34,5 +34,8 @@ environment:
   BITSTROM_OPTIONS_FILE: /data/options.json
 options:
   library_dir: /share/bitstrom
+  log_level: info
 schema:
   library_dir: str
+  # How much the add-on's Log tab says; debug is everything.
+  log_level: list(debug|info|warn|error)?

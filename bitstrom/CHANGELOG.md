@@ -1,5 +1,15 @@
 # Changelog
 
+## Unreleased
+
+- A **Log level** option: `debug` writes every request, every file served
+  and each command sent to a player to the add-on's Log tab. It takes effect
+  with the first server image that reads it (after 1.0.3).
+- The log carries the time on every line and says much more by default: a
+  summary at start, what the players do, why a file could not be served.
+- **Settings → Copy diagnostics** in the app copies the server's set-up and
+  last log lines, without secrets, for an issue or a support request.
+
 ## 1.0.2
 
 - A paused radio station plays again when resumed; before, it played what had

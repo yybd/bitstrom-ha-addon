@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.4.2
+
+- A star on the Radio / Podcasts / Songs bar, shown when the list holds
+  favourites: it shows only them, of every kind.
+- The list's tools stay on one line on a phone: Shuffle and Select show their
+  icon, and the three orders are one button with a menu.
+
 ## 1.4.1
 
 - A shuffle switch on the player: next, previous and playing on go through

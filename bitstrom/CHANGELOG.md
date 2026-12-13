@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.4.3
+
+- Searching a media server (DLNA / UPnP) looks in the artist, album and
+  composer too, not only the song title, and then searches each part of the
+  server when the whole gives nothing.
+- "Search in:" limits a media server search to one tag: the artist, the album
+  or the title, of those the server says it can search.
+- Media server results show their album art.
+
 ## 1.4.2
 
 - A star on the Radio / Podcasts / Songs bar, shown when the list holds

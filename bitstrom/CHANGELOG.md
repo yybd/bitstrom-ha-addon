@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.4.4
+
+- Phones keeping their library in step with the add-on no longer freeze on
+  a large library: only what changed goes up and back, and nothing goes when
+  nothing changed.
+- The add-on tells a library change apart from a settings change, so a
+  setting changed on one device does not send the library from the others.
+
 ## 1.4.3
 
 - Searching a media server (DLNA / UPnP) looks in the artist, album and

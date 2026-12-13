@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.4.1
+
+- A shuffle switch on the player: next, previous and playing on go through
+  the list in a random order. The list's Shuffle button still plays it
+  shuffled once.
+- The Radio / Podcasts / Songs bar says how many of each a collection holds,
+  and dims a kind it has none of; a collection that holds one kind opens on it.
+- Cancel sits first when picking several items, where Select was.
+- The first-run guide has a single Add a player button.
+
 ## 1.0.4
 
 This release also brings what Bitstrom 1.0.3 changed; the add-on went from

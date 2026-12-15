@@ -1,5 +1,26 @@
 # Changelog
 
+## 1.5.0
+
+- An item can be in several collections. The add sheet takes more than one and
+  says where the item already is; take it out of one, or of all.
+- New players: Kodi, VLC, Bang & Olufsen, and Squeezelite without LMS, with
+  the add-on as its server (port 3483, opened only when such a player is
+  looked for or played). MusicCast, SoundTouch, Devialet and OpenHome players
+  are each handled their own way.
+- New sources: the libraries of LMS and of your MPD players, Audiobookshelf,
+  Wikimedia Commons, Czech Radio, and in the Internet Archive LibriVox and a
+  classical shelf. A station list keeps its logos and groups.
+- While searching and browsing, what plays is marked: its button, and "Play
+  all", pause it and play it on.
+- Restoring a backup in "replace" mode no longer leaves the library empty.
+- Radio Paradise shows the song of the channel that plays; one song that
+  cannot play no longer stops a whole list; chapters and discs play in order.
+- A station from radio-browser is counted there when it is played, as the
+  directory asks: only the station's own id is sent.
+- Phones and computers still on 1.4.7 or earlier do not show the new kinds of
+  players.
+
 ## 1.4.7
 
 - The play queue has a window of its own: what plays and what comes after it,

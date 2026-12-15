@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.4.7
+
+- The play queue has a window of its own: what plays and what comes after it,
+  and a tap goes to any of it. It opens from the count in the player bar and
+  from Now playing. Music started from moOde's or another MPD player's own
+  screen shows that player's queue, and Next and Previous follow it.
+- Media servers and music folders: play any track while browsing or
+  searching, without adding it first. "Play all" works on search results too.
+- The play and add buttons on a row are icons, so long names have room.
+
 ## 1.4.6
 
 - The start screen walks a new user through three steps: where it plays,

@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.4.6
+
+- The start screen walks a new user through three steps: where it plays,
+  where the music comes from, and search. Each step lists the players and
+  sources that are already there.
+- The Players and Media servers screens show what was found the last time at
+  once, and look again in the background.
+- Players, Collections and Edit item open in the same floating window as
+  Search, Sources and Settings.
+- From 1.4.5: an item missing on one device is no longer taken for a deletion
+  when devices sync.
+
 ## 1.4.4
 
 - Phones keeping their library in step with the add-on no longer freeze on
